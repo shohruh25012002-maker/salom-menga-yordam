@@ -1,6 +1,7 @@
 {
   "name": "tajikistan-money-transfer",
   "version": "1.0.0",
+  "type": "module",
   "description": "TezPul — Tajikistan Money Transfer mobile web app (PWA) and Android Capacitor app",
   "private": true,
   "scripts": {
