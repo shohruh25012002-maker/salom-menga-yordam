@@ -1,0 +1,8 @@
+{
+  "appId": "tj.tezpul.transfer",
+  "appName": "TezPul",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

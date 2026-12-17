@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TezPul</string>
+    <string name="title_activity_main">TezPul</string>
+    <string name="package_name">tj.tezpul.transfer</string>
+    <string name="custom_url_scheme">tj.tezpul.transfer</string>
+</resources>
