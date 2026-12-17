@@ -28,6 +28,30 @@
       "created_at": "2026-12-17T19:35:23.542Z",
       "sender": "macOS",
       "is_cancelled": false
+    },
+    {
+      "id": "9d5c8dbb-67a7-4d4c-95b0-66ec0364bce1",
+      "role": "user",
+      "content": "ilova yaratish kerak?",
+      "status": "pending",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-17T19:35:52.211Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "dab67833-730f-4283-ac95-02b505e1b450",
+      "role": "agent",
+      "content": "Albatta! Qanday ilova yaratmoqchisiz? Boshlashimiz uchun quyidagilarni aytib bering:\n\n1. **Ilova turi va vazifasi:** Nima haqida bo‘lsin? (masalan: veb-ilova, vazifalar ro‘yxati, do‘kon, kalkulyator, o‘yin, portfolio sayt va hokazo)\n2. **Asosiy funksiyalar:** Qanday imkoniyatlar bo‘lishi kerak?\n3. **Dizayn va til:** Qanday ko‘rinishda va qaysi tilda (masalan, o‘zbek tilida) bo‘lsin?\n\nG‘oyangizni qisqacha yozsangiz, darhol yaratishni boshlaymiz!",
+      "status": "completed",
+      "model": "gemini-4-hydrogen-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "9d5c8dbb-67a7-4d4c-95b0-66ec0364bce1",
+      "created_at": "2026-12-17T19:36:03.160Z",
+      "sender": "macOS",
+      "is_cancelled": false
     }
   ]
 }
